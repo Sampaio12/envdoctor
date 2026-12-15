@@ -1,0 +1,4 @@
+{
+  "ports": [3000, 5000, 8000],
+  "note": "Reference configuration: ports checked by default in the demo docs. The CLI accepts --ports to override."
+}
