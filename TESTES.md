@@ -1,4 +1,4 @@
-# Matriz de testes — EnvDoctor v1.0.0 (Protocolo MUSE ELITE)
+# Matriz de testes — EnvDoctor v1.0.0 (Protocolo VOID ELITE)
 
 Ambiente: Python 3.12.3, pytest em venv isolado, Linux. Execução: `python -m pytest -q` → **31 passed, 0 failed**.
 
